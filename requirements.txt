@@ -1,0 +1,10 @@
+Flask
+Flask-SocketIO
+eventlet
+opencv-python
+mediapipe
+pycryptodome
+qrcode
+Pillow
+pyautogui
+numpy

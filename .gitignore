@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Generated/downloaded files
+Mobile_Downloads/*
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
